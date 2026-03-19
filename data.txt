@@ -1,0 +1,14 @@
+http://localhost:5000/api/v1/auth/register
+Body (JSON)
+{
+  "name": "Recruiter User",
+  "email": "recruiter@test.com",
+  "password": "123456",
+  "role": "recruiter"
+}
+
+jobid=69bba9a39aa8a43d8df342e3
+application id=69bbaa879aa8a43d8df342e8
+
+racruiter=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YmFjY2IyNzI5NWMzODUwOGI0MWY1NyIsInJvbGUiOiJyZWNydWl0ZXIiLCJpYXQiOjE3NzM5MDYyNzMsImV4cCI6MTc3MzkwNzE3M30.rVhClS4qjnWwvslSBteQn9-lF6H099_MchdKbHJW1Xo
+candiade=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YmI3NjI5Y2Y1ODFiYmFlZjJhMTU2NSIsInJvbGUiOiJjYW5kaWRhdGUiLCJpYXQiOjE3NzM5MDY0OTcsImV4cCI6MTc3MzkwNzM5N30.eofDx_ksdO6qLy2IQK2X6h16LhASyTnTKxBgvEVXk_8
